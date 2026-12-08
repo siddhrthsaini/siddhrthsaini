@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @siddhrthsaini
 - 👀 I’m interested in Artificial Intelligence
-- 🌱 I’m currently BACK-END DEVELOPER AND learning DSA
+- 🌱 I’m currently Working as  Backend Enginner AND learning DSA.
 - 💞️ I’m looking to collaborate on Artificial Intelligence based on Data Science
 - 📫 How to reach me siddhrthsaini@gmail.com
 
